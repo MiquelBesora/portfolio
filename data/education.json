@@ -1,0 +1,22 @@
+{
+  "education": [
+    {
+      "title": "Cicle Formatiu de Grau Superior en Desenvolupament d'Aplicacions Web",
+      "institution": "Institut Baix Camp",
+      "period": "2023 - Actualitat",
+      "description": "Formació en HTML, CSS, JavaScript, PHP i MySQL."
+    },
+    {
+      "title": "Batxillerat Cientificotecnològic",
+      "institution": "Institut Jaume Huguet",
+      "period": "2022"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "First certificate in English",
+      "issuer": "Cambridge",
+      "date": "2019"
+    }
+  ]
+}

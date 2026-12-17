@@ -1,0 +1,23 @@
+[
+  {
+    "category": "Frontend",
+    "items": [
+      { "name": "HTML", "level": 4 },
+      { "name": "CSS", "level": 3 },
+      { "name": "JavaScript", "level": 3 }
+    ]
+  },
+  {
+    "category": "Backend",
+    "items": [
+      { "name": "PHP", "level": 3 },
+      { "name": "Laravel", "level": 1 }
+    ]
+  },
+  {
+    "category": "Bases de dades",
+    "items": [
+      { "name": "MySQL", "level": 3 }
+    ]
+  }
+]

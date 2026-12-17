@@ -1,0 +1,13 @@
+{
+  "name": "Miquel Besora",
+  "headline": "Estudiant de desenvolupament d'aplicacions web",
+  "location": "Valls, Reus, Capafonts",
+  "about": [
+    "Sóc una persona curiosa i m'agrada entendre com funcionen les coses que m'agraden. Estic aprenent a crear pàgines web clares, accessibles i fàcils de mantenir.",
+    "En aquest portfolio mostro alguns exercicis i projectes d'estudi."
+  ],
+  "email": "miquelbesoram@gmail.com",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/MiquelBesora/" }
+  ]
+}

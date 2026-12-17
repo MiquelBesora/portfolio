@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Miquel Besora amb projectes, habilitats, aficions, formació i certificats.">
+  <title>Miquel Besora · Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contingut">Salta al contingut</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="brand">Miquel Besora</span>
+
+      <nav aria-label="Navegació principal">
+        <ul class="nav-list">
+          <li data-section="presentacio" hidden><a href="#presentacio">Presentació</a></li>
+          <li data-section="projectes" hidden><a href="#projectes">Projectes</a></li>
+          <li data-section="habilitats" hidden><a href="#habilitats">Habilitats</a></li>
+          <li data-section="aficions" hidden><a href="#aficions">Aficions</a></li>
+          <li data-section="formacio" hidden><a href="#formacio">Formació i certificats</a></li>
+          <li data-section="contacte" hidden><a href="#contacte">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contingut" tabindex="-1">
+    <noscript>
+      <p class="notice">Cal activar JavaScript per veure el currículum i els projectes. Les dades estan en fitxers JSON i el navegador les ha de llegir amb JavaScript.</p>
+    </noscript>
+
+    <p id="file-notice" class="notice" hidden>
+      Aquesta pàgina s'ha obert directament amb <code>file://</code>. Els navegadors bloquegen <code>fetch</code> en aquest mode: obre la pàgina amb un servidor local, per exemple amb l'extensió Live Server de VS Code o amb <code>python -m http.server</code>.
+    </p>
+
+    <section id="presentacio" class="section" aria-labelledby="profile-name" hidden>
+      <div class="container">
+        <header class="section-header">
+          <h1 id="profile-name">Miquel Besora</h1>
+        </header>
+        <div id="presentacio-content" class="hero"></div>
+      </div>
+    </section>
+
+    <section id="projectes" class="section" aria-labelledby="projects-title" hidden>
+      <div class="container">
+        <header class="section-header">
+          <h2 id="projects-title">Projectes</h2>
+        </header>
+
+        <div id="project-controls" class="filters">
+          <fieldset class="filter-group">
+            <legend>Categoria</legend>
+            <div id="category-filters" class="filter-buttons"></div>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Tecnologies</legend>
+            <div id="technology-filters" class="filter-buttons"></div>
+          </fieldset>
+
+          <div class="filter-group">
+            <label for="project-search">Cercar projectes</label>
+            <input id="project-search" class="search-input" type="search" autocomplete="off" placeholder="Títol, resum, categoria o tecnologia">
+          </div>
+
+          <div class="filter-actions">
+            <p id="project-count" class="project-count" aria-live="polite"></p>
+            <button id="clear-filters" class="filter-button" type="button">Netejar filtres</button>
+          </div>
+        </div>
+
+        <p id="projects-empty" class="notice" hidden>No hi ha projectes que coincideixin amb els filtres. Prova una altra cerca o neteja els filtres.</p>
+        <div id="projects-grid" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section id="habilitats" class="section" aria-labelledby="skills-title" hidden>
+      <div class="container">
+        <header class="section-header">
+          <h2 id="skills-title">Habilitats</h2>
+        </header>
+        <div id="habilitats-content" class="skill-grid"></div>
+      </div>
+    </section>
+
+    <section id="aficions" class="section" aria-labelledby="hobbies-title" hidden>
+      <div class="container">
+        <header class="section-header">
+          <h2 id="hobbies-title">Aficions</h2>
+        </header>
+        <div id="aficions-content" class="hobby-grid"></div>
+      </div>
+    </section>
+
+    <section id="formacio" class="section" aria-labelledby="education-title" hidden>
+      <div class="container">
+        <header class="section-header">
+          <h2 id="education-title">Formació i certificats</h2>
+        </header>
+        <div id="formacio-content" class="education-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacte" class="site-footer" aria-labelledby="contact-title" hidden>
+    <div class="container">
+      <h2 id="contact-title">Contacte</h2>
+      <div id="contacte-content"></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

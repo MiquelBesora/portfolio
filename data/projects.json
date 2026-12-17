@@ -1,0 +1,45 @@
+[
+  {
+    "title": "Llista de la compra",
+    "category": "Aplicació web",
+    "summary": "Aplicació per organitzar la compra setmanal i marcar els productes ja comprats.",
+    "technologies": ["PHP", "Laravel", "MySQL"],
+    "year": 2026,
+    "description": "Projecte fet en parella durant el curs. Permet crear llistes, afegir productes i consultar la llista des del mòbil.",
+    "team": ["Raúl Navarro"],
+    "role": "Co-Creador",
+    "image": "img/projects/LlistApp.png",
+    "links": [
+      { "label": "Veure projecte", "url": "https://llistes.duckdns.org/" },
+      { "label": "Codi", "url": "https://github.com/rnavarr00/llistacompra" }
+    ]
+  },
+  {
+    "title": "Free For Wall",
+    "category": "Joc",
+    "summary": "Joc senzill per practicar la creació de projectes amb agents d'IA.",
+    "technologies": ["IA"],
+    "year": 2026,
+    "description": "Projecte en parella per practicar la creació de projectes amb agents d'IA.",
+    "team": ["Raúl Navarro"],
+    "role": "Co-Creador",
+    "image": "img/projects/FreeForWall.png",
+    "links": [
+      { "label": "Veure projecte", "url": "http://144.91.116.227" },
+      { "label": "Codi", "url": "https://github.com/rnavarr00/quoridor" }
+    ]
+  },
+  {
+    "title": "Aquest portfolio",
+    "category": "Web",
+    "summary": "Pàgina d'una sola secció que llegeix el currículum i els projectes des de fitxers JSON.",
+    "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+    "year": 2026,
+    "description": "Projecte personal per mostrar el currículum i els projectes.",
+    "role": "Creador.",
+    "links": [
+      { "label": "Veure projecte", "url": "https://example.com/portfolio" },
+      { "label": "Codi", "url": "https://github.com/MiquelBesora/portfolio" }
+    ]
+  }
+]
