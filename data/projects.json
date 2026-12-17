@@ -37,8 +37,9 @@
     "year": 2026,
     "description": "Projecte personal per mostrar el currículum i els projectes.",
     "role": "Creador.",
+    "image": "img/projects/Portfolio.png",
     "links": [
-      { "label": "Veure projecte", "url": "https://example.com/portfolio" },
+      { "label": "Veure projecte", "url": "https://portfoliomiquel.duckdns.org" },
       { "label": "Codi", "url": "https://github.com/MiquelBesora/portfolio" }
     ]
   }

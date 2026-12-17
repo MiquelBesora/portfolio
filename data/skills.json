@@ -2,22 +2,22 @@
   {
     "category": "Frontend",
     "items": [
-      { "name": "HTML", "level": 4 },
-      { "name": "CSS", "level": 3 },
-      { "name": "JavaScript", "level": 3 }
+      { "name": "HTML", "level": 3 },
+      { "name": "CSS", "level": 2 },
+      { "name": "JavaScript", "level": 4 }
     ]
   },
   {
     "category": "Backend",
     "items": [
-      { "name": "PHP", "level": 3 },
+      { "name": "PHP", "level": 4 },
       { "name": "Laravel", "level": 1 }
     ]
   },
   {
     "category": "Bases de dades",
     "items": [
-      { "name": "MySQL", "level": 3 }
+      { "name": "MySQL", "level": 4 }
     ]
   }
 ]
